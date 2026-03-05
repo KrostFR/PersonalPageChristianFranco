@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Franco Ramírez Christian | Personal Page</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Modern font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation bar with image logo -->
+    <nav>
+        <div class="nav-container">
+            <img src="LogoK.png" alt="Logo" class="logo-img">
+            <ul class="nav-menu">
+                <li><a href="#" onclick="changeSection('inicio'); return false;">HOME</a></li>
+                <li><a href="#" onclick="changeSection('sobre-mi'); return false;">ABOUT ME</a></li>
+                <li><a href="#" onclick="changeSection('horarios'); return false;">SCHEDULE</a></li>
+                <li><a href="#" onclick="changeSection('cv'); return false;">CV</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home Section (with interactive shapes, social links and music player) -->
+        <section id="inicio" class="seccion activa">
+            <!-- Animated geometric shapes -->
+            <div class="figuras">
+                <div class="figura circulo"></div>
+                <div class="figura cuadrado"></div>
+                <div class="figura triangulo"></div>
+                <div class="figura circulo pequeño"></div>
+                <div class="figura cuadrado rotado"></div>
+                <div class="figura circulo grande"></div>
+            </div>
+            <div class="contenido">
+                <img src="Perfil.jpeg" alt="My photo" class="foto-perfil">
+                <h1>Franco Ramírez Christian</h1>
+                <p class="subtitulo">Engineering Student | Data Acquisition Systems🌟🦔</p>
+                
+                <!-- Social links -->
+                <div class="social-links">
+                    <a href="https://github.com/KrostFR" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:christian.francoramirez@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.linkedin.com/in/christian-franco-ram%C3%ADrez-baa013360/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="tel:+525567704348" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
+                </div>
+
+                <!-- NEW SECTION ABOUT 6G AND SEGMENT ROUTING -->
+
+                <div class="about-card">
+
+                <h3>Research Topic: 6G and Segment Routing v6</h3>
+
+                <p>
+                For the subject <strong>Secure Data Networks</strong>, I researched two important technologies 
+                that may define the future of communication networks: <strong>6G</strong> and 
+                <strong>Segment Routing over IPv6 (SRv6)</strong>.
+                </p>
+
+                <p>
+                <strong>6G</strong> is the next generation of mobile networks after 5G. It is still under research, 
+                but it is expected to offer extremely high data speeds, very low latency, and intelligent 
+                network management using artificial intelligence. These networks could support advanced 
+                applications such as holographic communication, smart cities, autonomous transportation, 
+                and massive Internet of Things (IoT) systems.
+                </p>
+
+                <p>
+                Another important technology is <strong>Segment Routing v6 (SRv6)</strong>. This technology 
+                uses IPv6 to control how packets travel through a network. Instead of routers deciding the 
+                path step by step, the sender can define the route directly inside the packet header. 
+                This makes networks more flexible, programmable, and efficient.
+                </p>
+
+                <p>
+                SRv6 is very useful for modern network architectures because it simplifies traffic engineering, 
+                improves scalability, and helps network operators manage large infrastructures. It can also 
+                support secure communication and better network performance.
+                </p>
+
+                <p>
+                Together, 6G and SRv6 represent an important step toward future intelligent networks that 
+                are faster, safer, and more adaptable to new digital services.
+                </p>
+
+                </div>
+
+                <!-- Music player (Sonic Frontiers album) -->
+                <div class="music-player">
+                    <h3 class="music-title">🎧 Music that inspires me</h3>
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/4G1L7sZheq5RAFNbqSbp3O?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    <p class="music-note">Ado :D</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section (English) -->
+        <section id="sobre-mi" class="seccion">
+            <h2>ABOUT ME</h2>
+            
+            <div class="about-card destacado">
+                <p class="about-intro">
+                    I'm <strong>Christian Franco Ramírez</strong>, an eighth-semester student at the 
+                    <strong>School of Engineering, UNAM</strong>. I'm passionate about applied engineering: 
+                    I enjoy understanding how hardware and software interact, designing practical solutions, 
+                    and taking projects from concept to implementation. I have training and experience in 
+                    data acquisition and analysis, interface development, and working with databases.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <div class="about-icon"><i class="fas fa-rocket"></i></div>
+                <h3>Brief project experience</h3>
+                <p>
+                    I'm part of the <strong>Data Acquisition System (DAS)</strong> and collaborate 
+                    with the <strong>UNAM AeroDesign</strong> team on specific tasks of acquiring, 
+                    processing, and visualizing flight information. My contribution focuses on 
+                    transforming signals and readings into useful information for the team, prioritizing 
+                    reliability and clarity in data presentation.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <div class="about-icon"><i class="fas fa-heart"></i></div>
+                <h3>Interests & personality</h3>
+                <p class="about-sub">
+                    I consider myself a curious person who enjoys simple things that recharge creativity.
+                </p>
+                <div class="gustos-grid">
+                    <div class="gusto-item">
+                        <i class="fas fa-tree"></i>
+                        <span>Going for walks to clear my mind</span>
+                    </div>
+                    <div class="gusto-item">
+                        <i class="fas fa-utensils"></i>
+                        <span>Exploring new places to eat</span>
+                    </div>
+                    <div class="gusto-item">
+                        <i class="fas fa-book"></i>
+                        <span>Lying on the grass to read</span>
+                    </div>
+                    <div class="gusto-item">
+                        <i class="fas fa-dice"></i>
+                        <span>Board games (strategy and fun)</span>
+                    </div>
+                    <div class="gusto-item">
+                        <i class="fas fa-gamepad"></i>
+                        <span>Fan of Sonic and pop culture</span>
+                    </div>
+                    <div class="gusto-item">
+                        <i class="fas fa-headphones"></i>
+                        <span>Vocaloid music and community</span>
+                    </div>
+                </div>
+                <p class="about-note">🍃🎲</p>
+            </div>
+
+            <div class="about-card valores">
+                <div class="about-icon"><i class="fas fa-bolt"></i></div>
+                <h3>Values & work style</h3>
+                <p>
+                    I work with <strong>discipline and attention to detail</strong>, but I equally value 
+                    collaboration and a good team environment. I'm interested in constantly learning, 
+                    providing practical solutions, and improving processes with efficiency and order. 
+                    I seek to balance technical rigor with moments of rest and leisure that help keep 
+                    my creativity active.
+                </p>
+            </div>
+        </section>
+
+        <!-- Schedule Section (table style) -->
+        <section id="horarios" class="seccion">
+            <h2>SCHEDULE & AVAILABILITY</h2>
+            <div class="table-responsive">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>MON (L)</th>
+                            <th>TUE (K)</th>
+                            <th>WED (M)</th>
+                            <th>THU (J)</th>
+                            <th>FRI (V)</th>
+                            <th>SAT (S)</th>
+                            <th>SUN (D)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- 07:00 - 07:50 -->
+                        <tr>
+                            <td class="time-col">07:00 - 08:00</td>
+                            <td class="empty"></td>
+                            <td class="subject-micro" rowspan="2">Microcomputadoras</td>
+                            <td class="empty"></td>
+                            <td class="subject-micro" rowspan="2">Microcomputadoras</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 08:00 - 08:50 -->
+                        <tr>
+                            <td class="time-col">08:00 - 09:00</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 09:00 - 09:50 -->
+                        <tr>
+                            <td class="time-col">09:00 - 10:00</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="subject-redes-lab" rowspan="2">Lab de Redes de Datos seguras</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 10:00 - 10:50 -->
+                        <tr>
+                            <td class="time-col">10:00 - 11:00</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 11:00 - 11:50 -->
+                        <tr>
+                            <td class="time-col">11:00 - 12:00</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="subject-micro-lab" rowspan="2">Lab de Microcomputadoras</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 12:00 - 12:50 -->
+                        <tr>
+                            <td class="time-col">12:00 - 13:00</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 13:00 - 13:50 -->
+                        <tr>
+                            <td class="time-col">13:00 - 12:00</td>
+                            <td class="subject-english" rowspan="2">Inglés</td>
+                            <td class="subject-mexico" rowspan="2">Recursos y Necesidades de México</td>
+                            <td class="subject-english" rowspan="2">Inglés</td>
+                            <td class="subject-mexico" rowspan="2">Recursos y Necesidades de México</td>
+                            <td class="subject-english" rowspan="2">Inglés</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 14:00 - 14:50 -->
+                        <tr>
+                            <td class="time-col">14:00 - 15:00</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 15:00 - 15:50 -->
+                        <tr>
+                            <td class="time-col">15:00 - 16:00</td>
+                            <td class="subject-graphics" rowspan="2">Computación Gráfica</td>
+                            <td class="empty"></td>
+                            <td class="subject-graphics" rowspan="2">Computación Gráfica</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 16:00 - 16:50 -->
+                        <tr>
+                            <td class="time-col">16:00 - 17:00</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 17:00 - 17:50 -->
+                        <tr>
+                            <td class="time-col">17:00 - 18:00</td>
+                            <td class="empty"></td>
+                            <td class="subject-graphics" rowspan="2">Lab Computación Gráfica</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 18:00 - 18:50 -->
+                        <tr>
+                            <td class="time-col">18:00 - 19:00</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 19:00 - 19:50 -->
+                        <tr>
+                            <td class="time-col">19:00 - 20:00</td>
+                            <td class="subject-redes" rowspan="2">Redes de Datos seguras</td>
+                            <td class="subject-redes" rowspan="2">Redes de Datos seguras</td>
+                            <td class="empty"></td>
+                            <td class="subject-redes" rowspan="2">Redes de Datos seguras</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 20:00 - 20:50 -->
+                        <tr>
+                            <td class="time-col">20:00 - 21:00</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 21:00 - 21:50 -->
+                        <tr>
+                            <td class="time-col">21:00 - 22:00</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                        <!-- 22:00 - 22:50 -->
+                        <tr>
+                            <td class="time-col">22:00 - 23:00</td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                            <td class="empty"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="nota">* Please contact me for more information.</p>
+        </section>
+
+        <!-- CV Section with PDF preview -->
+        <section id="cv" class="seccion">
+            <h2>RESUME</h2>
+            <p>You can view my CV below or download it:</p>
+            <div class="pdf-preview">
+                <iframe src="Franco_CV.pdf" class="pdf-viewer" frameborder="0"></iframe>
+            </div>
+            <a href="Franco_CV.pdf" download class="btn-descarga"><i class="fas fa-download"></i> DOWNLOAD CV (PDF)</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Franco Ramírez Christian · © 2026</p>
+    </footer>
+
+    <script>
+        function changeSection(id) {
+            const secciones = document.querySelectorAll('.seccion');
+            secciones.forEach(seccion => {
+                seccion.classList.remove('activa');
+            });
+            const seccionActiva = document.getElementById(id);
+            if (seccionActiva) {
+                seccionActiva.classList.add('activa');
+            }
+            window.scrollTo(0, 0);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const hash = window.location.hash.substring(1);
+            if (hash && document.getElementById(hash)) {
+                changeSection(hash);
+            }
+        });
+    </script>
+</body>
+</html>
